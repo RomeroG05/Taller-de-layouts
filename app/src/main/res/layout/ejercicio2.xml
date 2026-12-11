@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="16dp"
+    tools:context=".Ejercicio2">
+
+    <ImageView
+        android:id="@+id/imgNoticia"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:contentDescription="Imagen de la noticia"
+        android:src="@mipmap/ic_launcher"
+        app:srcCompat="@drawable/perfil" />
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_toEndOf="@id/imgNoticia"
+        android:text="Título de la noticia"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvFecha"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvTitulo"
+        android:layout_marginStart="12dp"
+        android:layout_toEndOf="@id/imgNoticia"
+        android:text="11 de diciembre de 2026" />
+
+    <TextView
+        android:id="@+id/tvAutor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvFecha"
+        android:layout_marginStart="12dp"
+        android:layout_toEndOf="@id/imgNoticia"
+        android:text="Autor: Anthony Romero" />
+
+    <Button
+        android:id="@+id/btnLeer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@id/imgNoticia"
+        android:layout_alignParentEnd="true"
+        android:text="Leer más" />
+
+    <Button
+        android:id="@+id/btn_regresar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/imgNoticia"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:minWidth="200dp"
+        android:text="@string/boton_regresar" />
+
+</RelativeLayout>
